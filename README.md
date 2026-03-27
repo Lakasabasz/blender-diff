@@ -8,6 +8,8 @@ Blend Diff extracts a `.blend` file from a git commit and compares it with the c
 - **Green** — new/moved vertices (current version)
 - **Red** — old positions (previous version)
 
+![Diff view — color-coded wireframe comparison](screenshots/diff_view.png)
+
 ## Requirements
 
 - Blender 4.0+
@@ -29,6 +31,10 @@ Blend Diff extracts a `.blend` file from a git commit and compares it with the c
 5. Click **Uruchom Diff**
 
 A new scene called **DIFF** is created with the comparison. Use the panel buttons to switch between the DIFF scene and your working scene.
+
+| Panel — main scene | Panel — DIFF scene |
+|---|---|
+| ![Panel main](screenshots/panel_main_scene.png) | ![Panel diff](screenshots/panel_diff_scene.png) |
 
 ## Standalone script
 
